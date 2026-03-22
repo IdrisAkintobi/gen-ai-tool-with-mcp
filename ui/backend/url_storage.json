@@ -1,0 +1,15 @@
+{
+  "urls": {
+    "7014123b": {
+      "original_url": "https://n.news.naver.com/article/016/0002527223?cds=news_media_pc",
+      "created_at": "2025-09-10T22:14:30.142434",
+      "clicks": 1
+    },
+    "909ec7ab": {
+      "original_url": "https://example.com/very/long/path?",
+      "created_at": "2026-03-22T07:02:36.047122",
+      "clicks": 1
+    }
+  },
+  "stats": {}
+}

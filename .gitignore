@@ -1,0 +1,77 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables / secrets (VERY important for MCP)
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+
+# MCP-specific (local configs, dev overrides)
+.mcp/
+.mcp_cache/
+.mcp_logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checkers / linters
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# SQLite / local DBs
+*.sqlite3
+db.sqlite3
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Node (if your MCP server has a frontend or tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Docker
+docker-compose.override.yml
+
+# Secrets / keys
+*.pem
+*.key
+*.crt
+
+# Local settings
+config.local.json
+settings.local.json

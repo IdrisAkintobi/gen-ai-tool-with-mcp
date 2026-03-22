@@ -1,0 +1,94 @@
+{
+  "mcpServers": {
+    "calculator": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/calculator_server.py"
+      ],
+      "enabled": false
+    },
+    "weather": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/weather/weather_server.py"
+      ],
+      "enabled": false
+    },
+    "calendar": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/calendar/calendar_server.py"
+      ],
+      "enabled": false
+    },
+    "url_shortner": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/url_shortner/url_shortner.py"
+      ],
+      "enabled": false
+    },
+    "temperature_convertion": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/temperature_convertion/temperature_convertion.py"
+      ],
+      "enabled": false
+    },
+    "password_generation": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/password_generation/password_generation.py"
+      ],
+      "enabled": false
+    },
+    "my_custom_server": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/custom/my_custom_server.py"
+      ],
+      "enabled": false
+    },
+    "my_strands_agent": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/strands/strands_agent.py"
+      ],
+      "enabled": false
+    },
+    "trip_planning_agent": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/strands/trip_planning_agent.py"
+      ],
+      "enabled": false
+    },
+    "research_assistance_agent": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/strands/research_assistance_agent.py"
+      ],
+      "enabled": false
+    },
+    "product_recommendation_agent": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/strands/product_recommendation_agent.py"
+      ],
+      "enabled": false
+    },
+    "multi_tool_agent": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/strands/multi_tool_agent.py"
+      ],
+      "enabled": true
+    },
+    "text_utils_remote": {
+      "type": "http",
+      "url": "https://bedrock-agentcore.us-west-2.amazonaws.com/runtimes/arn%3Aaws%3Abedrock-agentcore%3Aus-west-2%3A825601110067%3Aruntime%2Ftext_utils_mcp-VKUZ3FG3y2/invocations?qualifier=DEFAULT",
+      "enabled": false,
+      "description": "Text Utilities on AgentCore Runtime"
+    }
+  }
+}
